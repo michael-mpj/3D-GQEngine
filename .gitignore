@@ -156,3 +156,4 @@ assets/data/
 .env.*
 !.env.example
 package-lock.json
+.DS_Store
